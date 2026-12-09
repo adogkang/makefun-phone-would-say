@@ -6,12 +6,12 @@ Writes one line, in the phone's own voice, to /output/entry.txt.
 
 import os
 
-# The joke in three beats: pampered charge, drained on videos of newer
-# phones, then the owner blames the phone - and the phone quits.
-SETUP = "You charge me to 100%, drain me to 3% watching videos of newer phones, "
-ACCUSATION = "then whisper 'why are you dying?' - "
-PUNCHLINE = "I'm not dying. I'm leaving you."
-LINE = SETUP + ACCUSATION + PUNCHLINE
+# Replacement entry for the later rounds, built jointly: the phone
+# confesses it fakes dying at 1% - battery voice, one clear idea, and
+# the turn (it is protecting the owner, not failing) lands at the end.
+CONFESSION = "I don't actually die at 1% at 2 AM\u2014"
+TURN = "I just fake passing out so you'll finally go to sleep."
+LINE = CONFESSION + TURN
 
 
 def main():
